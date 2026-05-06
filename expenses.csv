@@ -1,0 +1,101 @@
+date,description,category,amount
+01-01-2025,Coffee,Food,39.67
+02-01-2025,Phone Recharge,Utilities,83.69
+03-01-2025,Coffee,Food,34.29
+04-01-2025,Bakery,Food,16.16
+05-01-2025,Streaming Subscription,Entertainment,61.42
+06-01-2025,Lunch,Food,24.76
+07-01-2025,Movie Ticket,Entertainment,48.62
+08-01-2025,Supermarket,Groceries,112.18
+09-01-2025,Coffee,Food,12.38
+10-01-2025,Coffee,Food,28.46
+11-01-2025,Fruit Stall,Groceries,35.54
+12-01-2025,Electricity Bill,Utilities,59.88
+13-01-2025,Dairy Shop,Groceries,70.13
+14-01-2025,Supermarket,Groceries,51.6
+15-01-2025,Electronics,Shopping,200.29
+16-01-2025,Gas Bill,Utilities,71.08
+17-01-2025,Game Arcade,Entertainment,77.76
+18-01-2025,Movie Ticket,Entertainment,79.73
+19-01-2025,Movie Ticket,Entertainment,79.69
+20-01-2025,Park Entry,Entertainment,39.52
+21-01-2025,Streaming Subscription,Entertainment,67.48
+22-01-2025,Phone Recharge,Utilities,72.91
+23-01-2025,Online Shopping,Shopping,142.86
+24-01-2025,Park Entry,Entertainment,72.29
+25-01-2025,Online Shopping,Shopping,115.66
+26-01-2025,Online Shopping,Shopping,428.81
+27-01-2025,Supermarket,Groceries,53.11
+28-01-2025,Street Food,Food,16.06
+29-01-2025,Books,Shopping,354.17
+30-01-2025,Park Entry,Entertainment,47.46
+31-01-2025,Shoes,Shopping,484.67
+01-02-2025,Books,Shopping,153.91
+02-02-2025,Grocery Store,Groceries,56.22
+03-02-2025,Grocery Store,Groceries,88.68
+04-02-2025,Lunch,Food,9.54
+05-02-2025,Local Market,Groceries,45.27
+06-02-2025,Park Entry,Entertainment,48.48
+07-02-2025,Streaming Subscription,Entertainment,77.55
+08-02-2025,Electricity Bill,Utilities,44.7
+09-02-2025,Fruit Stall,Groceries,101.51
+10-02-2025,Internet Bill,Utilities,68.43
+11-02-2025,Lunch,Food,14.29
+12-02-2025,Online Shopping,Shopping,399.73
+13-02-2025,Dairy Shop,Groceries,63.25
+14-02-2025,Online Shopping,Shopping,492.41
+15-02-2025,Electronics,Shopping,274.93
+16-02-2025,Phone Recharge,Utilities,91.85
+17-02-2025,Shoes,Shopping,120.67
+18-02-2025,Bakery,Food,9.2
+19-02-2025,Concert,Entertainment,77.82
+20-02-2025,Phone Recharge,Utilities,33.94
+21-02-2025,Supermarket,Groceries,120.6
+22-02-2025,Electronics,Shopping,109.94
+23-02-2025,Fast Food,Food,11.02
+24-02-2025,Online Shopping,Shopping,205.34
+25-02-2025,Supermarket,Groceries,68.19
+26-02-2025,Restaurant Dinner,Food,11.05
+27-02-2025,Streaming Subscription,Entertainment,18.96
+28-02-2025,Shoes,Shopping,175.09
+01-03-2025,Electronics,Shopping,60.69
+02-03-2025,Restaurant Dinner,Food,20.07
+03-03-2025,Movie Ticket,Entertainment,57.83
+04-03-2025,Shoes,Shopping,190.86
+05-03-2025,Supermarket,Groceries,50.72
+06-03-2025,Local Market,Groceries,20.84
+07-03-2025,Streaming Subscription,Entertainment,33.07
+08-03-2025,Movie Ticket,Entertainment,50.05
+09-03-2025,Supermarket,Groceries,142.08
+10-03-2025,Restaurant Dinner,Food,10.08
+11-03-2025,Shoes,Shopping,403.06
+12-03-2025,Street Food,Food,30.74
+13-03-2025,Clothes,Shopping,239.33
+14-03-2025,Fast Food,Food,34.95
+15-03-2025,Concert,Entertainment,32.93
+16-03-2025,Streaming Subscription,Entertainment,18.55
+17-03-2025,Game Arcade,Entertainment,28.52
+18-03-2025,Park Entry,Entertainment,31.34
+19-03-2025,Bakery,Food,15.42
+20-03-2025,Supermarket,Groceries,62.55
+21-03-2025,Park Entry,Entertainment,35.38
+22-03-2025,Restaurant Dinner,Food,19.18
+23-03-2025,Movie Ticket,Entertainment,16.5
+24-03-2025,Local Market,Groceries,96.93
+25-03-2025,Gas Bill,Utilities,82.1
+26-03-2025,Water Bill,Utilities,47.96
+27-03-2025,Phone Recharge,Utilities,60
+28-03-2025,Lunch,Food,34.21
+29-03-2025,Local Market,Groceries,109.22
+30-03-2025,Bakery,Food,39.89
+31-03-2025,Books,Shopping,430.44
+01-04-2025,Fast Food,Food,33.16
+02-04-2025,Clothes,Shopping,54.76
+03-04-2025,Coffee,Food,14.34
+04-04-2025,Grocery Store,Groceries,35.02
+05-04-2025,Grocery Store,Groceries,52
+06-04-2025,Coffee,Food,17.02
+07-04-2025,Gas Bill,Utilities,64.06
+08-04-2025,Lunch,Food,28.12
+09-04-2025,Concert,Entertainment,30.17
+10-04-2025,Game Arcade,Entertainment,28.57
